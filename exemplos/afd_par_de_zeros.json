@@ -1,0 +1,12 @@
+{
+  "nome": "AFD - Número Par de Zeros",
+  "descricao": "Aceita cadeias binárias com quantidade par de '0' (inclui ε).",
+  "estados": ["q_par", "q_imp"],
+  "alfabeto": ["0", "1"],
+  "estado_inicial": "q_par",
+  "estados_finais": ["q_par"],
+  "transicoes": {
+    "q_par": { "0": "q_imp", "1": "q_par" },
+    "q_imp": { "0": "q_par", "1": "q_imp" }
+  }
+}

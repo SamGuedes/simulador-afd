@@ -1,0 +1,11 @@
+{
+  "nome": "AFD - Inválido (Teste de Erro)",
+  "descricao": "Arquivo propositalmente inválido: referencia o estado inexistente 'q99'.",
+  "estados": ["q0", "q1"],
+  "alfabeto": ["a", "b"],
+  "estado_inicial": "q0",
+  "estados_finais": ["q1"],
+  "transicoes": {
+    "q0": { "a": "q99", "b": "q0" }
+  }
+}

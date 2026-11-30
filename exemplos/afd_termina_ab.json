@@ -1,0 +1,13 @@
+{
+  "nome": "AFD - Termina com 'ab'",
+  "descricao": "Aceita cadeias sobre {a, b} que terminam com 'ab'.",
+  "estados": ["q0", "q1", "q2"],
+  "alfabeto": ["a", "b"],
+  "estado_inicial": "q0",
+  "estados_finais": ["q2"],
+  "transicoes": {
+    "q0": { "a": "q1", "b": "q0" },
+    "q1": { "a": "q1", "b": "q2" },
+    "q2": { "a": "q1", "b": "q0" }
+  }
+}
