@@ -13,7 +13,6 @@ import argparse
 import sys
 
 from src.interface_cli import executar_cli
-from src.interface_gui import iniciar_gui
 
 
 def criar_parser() -> argparse.ArgumentParser:
@@ -43,6 +42,12 @@ def main() -> int:
     args = criar_parser().parse_args()
     if args.cli or args.entrada is not None:
         return executar_cli(caminho_arquivo=args.arquivo, entrada=args.entrada)
+
+    try:
+        from src.interface_gui import iniciar_gui
+    except ModuleNotFoundError:
+        print("Tkinter nao encontrado neste sistema. Iniciando em modo terminal.")
+        return executar_cli(caminho_arquivo=args.arquivo)
 
     iniciar_gui(arquivo_inicial=args.arquivo)
     return 0

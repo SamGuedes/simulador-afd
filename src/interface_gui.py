@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import math
 from pathlib import Path
+import sys
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 
@@ -31,7 +32,8 @@ COR_ERRO = "#DC2626"
 COR_INFO_BG = "#EFF6FF"
 COR_INFO_FG = "#1D4ED8"
 
-DIRETORIO_EXEMPLOS = Path(__file__).resolve().parent.parent / "exemplos"
+BASE_DIR = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent.parent))
+DIRETORIO_EXEMPLOS = BASE_DIR / "exemplos"
 
 
 class SimuladorGUI:
